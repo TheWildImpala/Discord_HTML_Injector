@@ -1,1 +1,1 @@
-# Discord_HTML_Injector
+# Discord HTML Injector
